@@ -34,6 +34,22 @@ Diseñar una base de datos relacional que cumpla con los siguientes criterios:
 
 ---
 
+# Problema.
+
+Se requiere un sistema que permita almacenar la información de los precios del combustible en las diferentes estaciones de servicio del mundo.
+
+Este sistema permitirá a las personas conocer cuáles son las estaciones de servicio con el precio de combustible más económico en el momento.
+
+Los usuarios se registrarán en el sistema con su email y password, y podrán crear las estaciones de servicio, colocar su ubicación, nombre y los precios de los diferentes combustibles.
+
+Desde la aplicación los usuarios podrán ver las estaciones de servicios cercanas con información de los precios de los combustibles ofrecidos.
+
+Para incentivar el uso de la aplicación, los usuarios obtendrán puntajes que podrán redimir en las diferentes estaciones de servicio para comprar combustible.
+
+Se guardara el histórico de los registros realizados por los usuarios. Creación, cambio de precios, etc.
+
+---
+
 ## Modelo entidad–relación
 
 ![Modelo Entidad-Relación](entidad–relación.png)
