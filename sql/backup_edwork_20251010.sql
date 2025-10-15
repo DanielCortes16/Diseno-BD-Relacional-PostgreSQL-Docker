@@ -1,0 +1,1 @@
+docker exec -t postgresed pg_dump -U postgres -d edwork > backup_edwork_20251010.sql
